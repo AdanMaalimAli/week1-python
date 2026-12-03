@@ -1,13 +1,11 @@
-# My personal introduction program
+# Personal Budget & Expense Tracker
 
-# Creating variables
-name = "Adan"
-age = 25
-favourite_language = "Python"
-goal = "To become a skilled software developer"
+# Ask the user for item price and quantity
+price = float(input("Enter the price of one item: "))
+quantity = int(input("Enter the quantity you want: "))
 
-# Displaying my introduction
-print("Hello! My name is", name)
-print("I am", age, "years old.")
-print("My favourite programming language is", favourite_language)
-print("My goal for this course is", goal)
+# Calculate the total cost
+total = price * quantity
+
+# Display the summary using an f-string
+print(f"{quantity} items at {price:.2f} each = {total:.2f}")
